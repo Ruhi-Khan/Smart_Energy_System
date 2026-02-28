@@ -1,0 +1,16 @@
+date,room,units_consumed
+2026-01-01,Hall,5
+2026-01-01,Kitchen,3
+2026-01-01,Bedroom1,4
+2026-01-01,Bedroom2,2
+2026-01-01,Balcony,1
+2026-01-02,Hall,6
+2026-01-02,Kitchen,2
+2026-01-02,Bedroom1,5
+2026-01-02,Bedroom2,3
+2026-01-02,Balcony,1
+2026-01-03,Hall,4
+2026-01-03,Kitchen,3
+2026-01-03,Bedroom1,4
+2026-01-03,Bedroom2,2
+2026-01-03,Balcony,1

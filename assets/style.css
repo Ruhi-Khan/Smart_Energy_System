@@ -1,0 +1,57 @@
+/* ---------------- MAIN BACKGROUND ---------------- */
+.stApp {
+    background: linear-gradient(135deg, #d8f3dc, #b7e4c7);
+    color: #1b4332;
+}
+
+/* ---------------- MAIN CONTENT CONTAINER ---------------- */
+.block-container {
+    background-color: rgba(255, 255, 255, 0.6);
+    padding: 2rem;
+    border-radius: 15px;
+}
+
+/* ---------------- SIDEBAR ---------------- */
+section[data-testid="stSidebar"] {
+    background-color: #95d5b2;
+}
+
+/* ---------------- METRIC CARDS ---------------- */
+[data-testid="stMetric"] {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 15px;
+    border-radius: 12px;
+}
+
+/* ---------------- BUTTONS ---------------- */
+button {
+    background-color: #52b788 !important;
+    color: white !important;
+    border-radius: 8px !important;
+}
+
+button:hover {
+    background-color: #40916c !important;
+}
+
+
+
+
+
+/* ============================= */
+/* CENTER LOGIN PAGE COMPLETELY */
+/* ============================= */
+
+/* Apply only when sidebar is NOT visible (login page) */
+body:not(:has(section[data-testid="stSidebar"])) .main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+/* Limit width of login box */
+body:not(:has(section[data-testid="stSidebar"])) .block-container {
+    max-width: 700px;
+    width: 170%;
+}
